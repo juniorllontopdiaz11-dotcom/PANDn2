@@ -23,7 +23,9 @@ Star it if it saves you a week of reading. PRs with corrections and new findings
 
 - [LOGICA.md](LOGICA.md): MIPS R5900/MMI/VU0 lifting to C++, IOP interpreter + HLE, VU1/GS bottlenecks, Android input and rendering.
 
-No port code of our own here yet: we have not shipped a PS2 port. Our open code lives in the sister repos: [PANDnV](https://github.com/juniorllontopdiaz11-dotcom/PANDnV) (PS Vita, Toukiden 2 at 60 fps), [PANDn3](https://github.com/juniorllontopdiaz11-dotcom/PANDn3) (PS3 port code), [Mitch1](https://github.com/juniorllontopdiaz11-dotcom/Mitch1) (Switch patches and tools). All of it was built by one person leading a crew of cheap/free AI models: [PANDnCrew](https://github.com/juniorllontopdiaz11-dotcom/PANDnCrew).
+- [ps2-android/](ps2-android/): **tool** to take any PS2 game to Android with PS2Recomp's official Android runner: `new_config.py` writes the recompiler config, `port.sh` builds the APK. Untested on a real game so far; bring your own dumped ELF.
+
+We have not shipped a PS2 port of our own yet. Our open code lives in the sister repos: [PANDnV](https://github.com/juniorllontopdiaz11-dotcom/PANDnV) (PS Vita, Toukiden 2 at 60 fps), [PANDn3](https://github.com/juniorllontopdiaz11-dotcom/PANDn3) (PS3 port code), [Mitch1](https://github.com/juniorllontopdiaz11-dotcom/Mitch1) (Switch patches and tools). All of it was built by one person leading a crew of cheap/free AI models: [PANDnCrew](https://github.com/juniorllontopdiaz11-dotcom/PANDnCrew).
 
 Paths like `ref/<project>/file:line` point to the upstream repositories listed below (clone them under `ref/` to follow each citation).
 
